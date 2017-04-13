@@ -1,6 +1,3 @@
-
-
-#How the Composite Pattern is used by jQuery
 you can see a javascript file called compositevalue.js that explain in javascript how jquery perform.
 The Composite Pattern is an integral part of jQuery's architecture and is applied from the very core $() function itself. Each call to the $() function creates and returns an element collection object, which is often simply referred as a jQuery object. This is exactly where we see the first principle of the Composite Patterns; in fact, instead
 of returning a single element, the $() function returns a collection of elements.
